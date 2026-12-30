@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/admin.css">
+<script src="data/admin-hesap.js" defer></script>
+<script src="assets/js/sunucu.js" defer></script>
+<script src="assets/js/giris.js" defer></script>
+<title>Giriş Yap · Bingöl Patili Dostlar Derneği</title>
+<meta name="claude:search" content="Bingöl Patili Dostlar Derneği giriş sayfası. Üyeler ve yönetici e-posta ve şifreyle giriş yapar; yeni üyeler hesap oluşturur. Siyah zemin üzerinde kırmızı sekmeli beyaz giriş kartı.">
+</head>
+<body class="giris-sayfa" data-mod="giris">
+<main class="giris-kap">
+  <a class="giris-marka" href="index.html"><img src="images/logo.jpg" alt=""><span>Bingöl Patili Dostlar Derneği<small>Merhamet paylaştıkça çoğalır</small></span></a>
+
+  <section class="giris-kart" id="giris" hidden>
+    <div class="giris-sekmeler" role="tablist">
+      <button type="button" role="tab" id="sekme-giris" aria-selected="true" aria-controls="giris-form">Giriş yap</button>
+      <button type="button" role="tab" id="sekme-kayit" aria-selected="false" aria-controls="kayit-form">Hesap oluştur</button>
+    </div>
+
+    <form id="giris-form" role="tabpanel" aria-labelledby="sekme-giris" novalidate>
+      <label class="alan"><span>E-posta</span><input type="email" name="eposta" autocomplete="username" required></label>
+      <label class="alan"><span>Şifre</span><input type="password" name="sifre" autocomplete="current-password" required></label>
+      <p class="hata" role="alert" hidden></p>
+      <button class="dugme genis" type="submit">Giriş yap</button>
+      <details class="unuttum">
+        <summary>Şifremi unuttum</summary>
+        <p>Şifreni sıfırlamak için derneğe ulaş. Yöneticiysen şifre sıfırlama adımları sitenin README dosyasında.</p>
+      </details>
+    </form>
+
+    <form id="kayit-form" role="tabpanel" aria-labelledby="sekme-kayit" novalidate hidden>
+      <label class="alan"><span>Ad soyad</span><input name="ad" autocomplete="name" required></label>
+      <label class="alan"><span>E-posta</span><input type="email" name="eposta" autocomplete="email" required></label>
+      <label class="alan"><span>Telefon</span><input type="tel" name="tel" autocomplete="tel"></label>
+      <label class="alan"><span>Şifre</span><input type="password" name="sifre" autocomplete="new-password" minlength="8" required><small>En az 8 karakter, harf ve rakam karışık.</small></label>
+      <label class="alan"><span>Şifre (tekrar)</span><input type="password" name="sifre2" autocomplete="new-password" minlength="8" required></label>
+      <label class="onay-kutu"><input type="checkbox" name="onay" required><span>Bilgilerimin, dernek benimle iletişime geçsin diye kullanılmasını kabul ediyorum.</span></label>
+      <p class="hata" role="alert" hidden></p>
+      <button class="dugme genis" type="submit">Hesap oluştur</button>
+    </form>
+  </section>
+
+  <section class="giris-kart" id="degistir" hidden>
+    <h1>Şifreyi değiştir</h1>
+    <form id="degistir-form" novalidate>
+      <label class="alan"><span>Şu anki şifre</span><input type="password" name="eski" autocomplete="current-password" required></label>
+      <label class="alan"><span>Yeni şifre</span><input type="password" name="sifre" autocomplete="new-password" minlength="8" required><small>En az 8 karakter.</small></label>
+      <label class="alan"><span>Yeni şifre (tekrar)</span><input type="password" name="sifre2" autocomplete="new-password" minlength="8" required></label>
+      <p class="hata" role="alert" hidden></p>
+      <button class="dugme genis" type="submit">Şifreyi değiştir</button>
+      <p class="alt-baglanti"><a href="admin.html">Panele dön</a></p>
+    </form>
+  </section>
+
+  <section class="giris-kart" id="hazir" hidden>
+    <h1>Yönetici şifresi kaydedildi</h1>
+    <p class="aciklama">Bu tarayıcıda yeni bilgilerle giriş yapabilirsin. Sitenin yüklendiği her yerde çalışması için aşağıdaki içeriği sitedeki <code>data/admin-hesap.js</code> dosyasına koy. İçinde şifren yok, yalnızca geri çözülemeyen bir özeti var.</p>
+    <textarea id="hesap-metin" readonly></textarea>
+    <div class="dugmeler">
+      <button class="dugme" type="button" id="hesap-indir">admin-hesap.js indir</button>
+      <button class="dugme gri" type="button" id="hesap-kopyala">Kopyala</button>
+    </div>
+    <a class="dugme genis koyu" href="admin.html">Panele geç</a>
+  </section>
+
+  <p class="giris-alt"><a href="index.html">← Siteye dön</a></p>
+</main>
+</body>
+</html>

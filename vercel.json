@@ -1,0 +1,8 @@
+{
+  "routes": [
+    { "src": "/data/canli\\.js", "dest": "/api/canli" },
+    { "src": "/(admin|giris|yonetici-kur|hesabim|kayitlar)(\\.html)?", "headers": { "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store" }, "continue": true },
+    { "src": "/(.*)", "headers": { "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin" }, "continue": true },
+    { "handle": "filesystem" }
+  ]
+}

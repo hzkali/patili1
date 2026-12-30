@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bingöl Patili Dostlar Derneği</title>
+<meta name="claude:search" content="Bingöl Patili Dostlar Derneği için çok sayfalı dernek web sitesi. Sokak hayvanlarının kurtarılması, beslenmesi, tedavisi ve sahiplendirilmesi anlatılıyor; başkan, gönüllüler, sponsorlar, fotoğraf galerisi, videolar, bağış ve iletişim sayfaları var. Solda kırmızı menü, tam ekran slaytlar ve siyah panellerle, kedi ve köpek çizimli bir hayvan derneği sitesi; içerik yönetim panelinden düzenlenir.">
+<meta name="description" content="Bingöl'de sokak hayvanlarını besleyen, tedavi eden ve sahiplendiren gönüllü dernek.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="apple-touch-icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="data/site-data.js" defer></script>
+<script src="data/canli.js" defer></script>
+<script src="assets/js/sunucu.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</head>
+<body data-sayfa="anasayfa">
+<main>
+<section class="tam gundem" id="gundem" aria-label="Gündem">
+  <div class="etiket-yer"><span class="kutu-etiket">Gündem</span></div>
+  <div class="marka-filigran" id="filigran"></div>
+  <div class="slaytlar" id="slaytlar"></div>
+  <div class="slayt-ok"><button type="button" id="onceki" aria-label="Önceki">‹</button><button type="button" id="sonraki" aria-label="Sonraki">›</button></div>
+  <a class="asagi" href="#yapiyoruz" aria-label="Aşağı kaydır">⌄</a>
+</section>
+
+<section class="panel-bolum" id="yapiyoruz" aria-label="Neler yapıyoruz">
+  <div class="gorsel" id="gorsel-yapiyoruz"><div class="baslik-yer"><span class="kutu-etiket kirmizi">Neler yapıyoruz?</span></div></div>
+  <div class="panel-liste" id="liste-yapiyoruz"></div>
+</section>
+
+<section class="panel-bolum ters" id="destek" aria-label="Nasıl destek olabilirim">
+  <div class="gorsel renkli" id="gorsel-destek"><div class="baslik-yer"><span class="kutu-etiket kirmizi">Nasıl destek olabilirim?</span></div></div>
+  <div class="panel-liste" id="liste-destek"></div>
+</section>
+
+<div class="istatistik" id="istatistik"></div>
+
+<section class="bolum acik-renk" id="baskanimiz"><div class="kap baskan-blok">
+  <div class="profil-foto" style="position:static" id="baskan-foto"></div>
+  <div><span class="etiket">Başkanımızdan</span><h2 id="baskan-ad"></h2><span class="gorev" id="baskan-unvan"></span><div class="alinti" id="baskan-mesaj"></div><a class="btn" href="baskan.html">Başkanımızı tanıyın</a></div>
+</div></section>
+
+<section class="bolum" id="yuva-arayanlar"><div class="kap">
+  <div class="bolum-bas"><span class="etiket">Yuva arıyorlar</span><h2>Sahiplendirme bekleyen dostlarımız</h2></div>
+  <div class="izgara uc" id="dostlar"></div>
+  <p style="margin-top:2rem"><a class="btn siyah" href="sahiplendirme.html">Tüm dostları gör</a></p>
+</div></section>
+
+<section class="bolum koyu" id="ekibimiz"><div class="kap">
+  <div class="bolum-bas"><span class="etiket">Ekibimiz</span><h2>Gönüllülerimiz</h2><p>Bu çalışmaların arkasında gönüllü emeği var.</p></div>
+  <div class="izgara" id="gonulluler"></div>
+  <p style="margin-top:2rem"><a class="btn" href="gonulluler.html">Tüm gönüllüler</a></p>
+</div></section>
+
+<section class="bolum" id="dostlarimiz"><div class="kap">
+  <div class="bolum-bas"><span class="etiket">Destekçilerimiz</span><h2>Sponsorlarımız</h2></div>
+  <div class="sponsor-serit" id="sponsor-serit"></div>
+  <p style="margin-top:1.5rem"><a class="btn cizgili" href="sponsorlar.html">Tüm sponsorlarımız</a></p>
+</div></section>
+
+<section class="bolum" id="cagri" style="padding-top:0"><div class="kap"><div class="cagri">
+  <h2>Bir patiye umut ol</h2><p>Mama, tedavi ya da bir sıcak yuva. Her destek bir canı hayata bağlar.</p>
+  <div class="dugmeler" style="justify-content:center"><a class="btn" href="bagis.html">Destek Ol</a><a class="btn cizgili" href="iletisim.html">Bize Ulaşın</a></div>
+</div></div></section>
+</main>
+</body>
+</html>

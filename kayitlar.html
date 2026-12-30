@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr" class="kilitli">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Başvurular ve Üyeler · Bingöl Patili Dostlar Derneği</title>
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/admin.css">
+<script src="data/admin-hesap.js"></script>
+<script src="assets/js/sunucu.js"></script>
+<script src="assets/js/oturum.js"></script>
+<script src="assets/js/kayitlar.js" defer></script>
+</head>
+<body>
+<header class="ust">
+  <a class="marka" href="index.html"><img src="images/logo.jpg" alt=""><span>Başvurular ve Üyeler<small>Bingöl Patili Dostlar Derneği</small></span></a>
+  <div class="islemler">
+    <a class="dugme cizgi kucuk" href="admin.html">Panele dön</a>
+    <span class="hesap" id="hesap"></span>
+    <a class="dugme cizgi kucuk" href="giris.html?cikis">Çıkış yap</a>
+  </div>
+</header>
+<main id="icerik" style="max-width:1200px;margin:0 auto;padding:1rem 20px 3rem">
+  <p class="kayit-bos" id="yerel" hidden>Bu sayfa site Vercel'de çalışırken dolar. Bu önizlemede başvurular derneğin e-postasına gider, üye hesapları yalnızca kullanılan tarayıcıda durur.</p>
+  <div id="sunucu-alan" hidden>
+    <div class="kayit-ust"><h2>Üyelik başvuruları (<span id="b-sayi">0</span>)</h2><button type="button" class="dugme kucuk" id="b-csv">CSV indir</button></div>
+    <div class="tablo-kap" id="b-tablo"></div>
+    <div class="kayit-ust"><h2>Üye hesapları (<span id="u-sayi">0</span>)</h2><button type="button" class="dugme kucuk" id="u-csv">CSV indir</button></div>
+    <div class="tablo-kap" id="u-tablo"></div>
+  </div>
+</main>
+</body>
+</html>

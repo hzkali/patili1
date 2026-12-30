@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Üye Ol · Bingöl Patili Dostlar Derneği</title>
+<meta name="description" content="Bingöl Patili Dostlar Derneği'ne gönüllü, asil üye ya da destekçi olarak katılın.">
+<meta name="claude:search" content="Bingöl Patili Dostlar Derneği üyelik başvuru sayfası. Gönüllü, asil üye ve destekçi türleri, destek alanları kutucukları ve başvuru formu.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="apple-touch-icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="data/site-data.js" defer></script>
+<script src="data/canli.js" defer></script>
+<script src="assets/js/sunucu.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</head>
+<body data-sayfa="uyeol">
+<main>
+<section class="sayfa-bas"><div class="kap"><span class="etiket">Üye Ol</span><h1 id="uye-baslik">Ailemize katılın</h1><p id="uye-giris"></p></div></section>
+
+<section class="bolum"><div class="kap dar">
+  <form id="form" class="kutu uye-form" novalidate>
+    <fieldset>
+      <legend>Nasıl katılmak istersiniz?</legend>
+      <div class="tur-liste" id="turler"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Bilgileriniz</legend>
+      <div class="iki-alan">
+        <div class="alan"><label for="ad">Ad Soyad *</label><input id="ad" name="ad" autocomplete="name" required></div>
+        <div class="alan"><label for="tel">Telefon *</label><input id="tel" name="tel" type="tel" autocomplete="tel" required></div>
+        <div class="alan"><label for="eposta">E-posta</label><input id="eposta" name="eposta" type="email" autocomplete="email"></div>
+        <div class="alan"><label for="sehir">Şehir / İlçe</label><input id="sehir" name="sehir" placeholder="Örn. Bingöl Merkez"></div>
+        <div class="alan"><label for="meslek">Meslek</label><input id="meslek" name="meslek"></div>
+      </div>
+    </fieldset>
+
+    <fieldset id="alanlar-grup">
+      <legend>Hangi konularda destek olabilirsiniz?</legend>
+      <div class="kutucuk-liste" id="alanlar"></div>
+    </fieldset>
+
+    <div class="alan"><label for="mesaj">Eklemek istedikleriniz</label><textarea id="mesaj" name="mesaj" rows="4" placeholder="Örn. hafta sonları müsaitim, evimde geçici yuva olabilir…"></textarea></div>
+
+    <label class="kutucuk onay"><input type="checkbox" name="onay" required><span id="onay-yazi"></span></label>
+    <details class="aydinlatma"><summary>Kişisel verilerin korunması hakkında</summary><p id="aydinlatma"></p></details>
+
+    <div class="tuzak" aria-hidden="true"><label for="web">Web siteniz (boş bırakın)</label><input id="web" name="web" tabindex="-1" autocomplete="off"></div>
+    <p class="form-hata" id="uye-hata" role="alert" hidden></p>
+    <button class="btn" type="submit">Başvuruyu gönder</button>
+    <p class="not">Gönder'e bastığınızda e-posta uygulamanız başvurunuzla birlikte açılır. Açılmazsa aşağıdaki metni kopyalayıp derneğe gönderebilirsiniz.</p>
+  </form>
+
+  <section class="kutu uye-sonuc" id="sonuc" hidden aria-live="polite">
+    <h3>Başvurunuz hazır</h3>
+    <p id="sonuc-yazi"></p>
+    <textarea id="sonuc-metin" rows="10" readonly></textarea>
+    <button class="btn siyah" type="button" id="sonuc-kopyala">Başvuru metnini kopyala</button>
+  </section>
+</div></section>
+</main>
+</body>
+</html>

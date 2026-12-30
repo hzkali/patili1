@@ -1,0 +1,7 @@
+{
+  "name": "bingol-patili-dostlar",
+  "private": true,
+  "description": "Bingöl Patili Dostlar Derneği web sitesi (statik sayfalar + Vercel sunucu fonksiyonları)",
+  "scripts": { "start": "node yerel-sunucu.js" },
+  "engines": { "node": ">=18" }
+}
